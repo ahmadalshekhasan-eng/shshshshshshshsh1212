@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوحة التحكم</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+<h1>لوحة تحكم شهداء شويحة</h1>
+
+
+<div class="form-box">
+
+
+<input type="text" id="name" placeholder="اسم الشهيد">
+
+<input type="text" id="birth" placeholder="سنة الميلاد">
+
+<input type="text" id="date" placeholder="تاريخ الاستشهاد">
+
+
+
+
+<input type="file" id="imageFile" accept="image/*">
+
+<img id="preview" width="150">
+
+<textarea id="story" placeholder="قصة الشهيد"></textarea>
+
+<button onclick="addMartyr()">
+حفظ البيانات
+</button>
+
+
+</div>
+
+
+
+<h2>قائمة الشهداء</h2>
+
+
+<div id="list"></div>
+
+
+
+</div>
+
+
+
+<script src="js/dashboard.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "الشهيد الأول",
+        "birth": "1990",
+        "birthPlace": "قرية شويحة",
+        "date": "2015",
+        "place": "سوريا",
+        "image": "images/martyrs/martyr1.jpg",
+        "story": "نبذة عن حياة الشهيد الأول ومواقفه.",
+        "category": "شهيد"
+    },
+
+
+    {
+        "id": 2,
+        "name": "الشهيد الثاني",
+        "birth": "1995",
+        "birthPlace": "قرية شويحة",
+        "date": "2016",
+        "place": "سوريا",
+        "image": "images/martyrs/martyr2.jpg",
+        "story": "نبذة عن حياة الشهيد الثاني.",
+        "category": "شهيد"
+    }
+]

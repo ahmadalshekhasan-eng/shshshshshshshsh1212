@@ -1,0 +1,13 @@
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero img {
+        height: 250px;
+    }
+
+}
+
